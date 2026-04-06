@@ -1,0 +1,20 @@
+# Environment Variables
+.env
+.venv
+venv/
+env/
+__pycache__/
+*.pyc
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Chrome Extension garbage
+dist/
+build/
+.crx
+
+# IDEs
+.vscode/
+.idea/
